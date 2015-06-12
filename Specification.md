@@ -16,4 +16,8 @@ Buer can only do purchasing.
 The main table storing users is store_user table (you can see [ER diagram](https://www.ruimo.com/jenkins/view/store/job/store-erd-snapshot/doclinks/1/relationships.html)). Store owner has a record in site_user table. The following table shows three types of users and database record.
 
 | User type   | store_user  | site_user |
+|-------------|-------------|-----------|
+| Super User  | user_role=0 | none      |
+| Store Owner | user_role=1 | yes       |
+| Buyer       | user_role=1 | none      |
 
