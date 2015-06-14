@@ -23,4 +23,8 @@ The main table storing users is store_user table (you can see [ER diagram](https
 
 ## Employees
 
-The application supports employee users. Sites for employees not for everyone. In this case, the user id of employee should be in format "n-xxxxxx" where n is site id (surrogate key of site table).
+The application supports employee users. Sites for employees are not for everyone and need login to browse. In this case, the user id of employee should be in format "n-xxxxxx" where n is site id (surrogate key of site table).
+
+## Unregistered users
+
+If the first_name column of store_user is left blank, the user will be redirected to user registration form when the user log in to the site.
