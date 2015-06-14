@@ -21,3 +21,6 @@ The main table storing users is store_user table (you can see [ER diagram](https
 | Store Owner | user_role=1       | yes              |
 | Buyer       | user_role=1       | none             |
 
+## Employees
+
+The application supports employee users. Sites for employees not for everyone. In this case, the user id of employee should be in format "n-xxxxxx" where n is site id (surrogate key of site table).
