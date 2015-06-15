@@ -2,13 +2,13 @@
 
 There are three types of users.
 
-* Super user
+* Super user:
     Super user can do anything including administration tasks and purchasing.
 
-* Store owner
+* Store owner:
     Store owner can do some sort of administration tasks tasks and purchasing.
 
-* Buyer
+* Buyer:
     Buer can only do purchasing.
 
 ## Users and database
